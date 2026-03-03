@@ -7,7 +7,7 @@ import Login from './components/Login.jsx'
 import Home from './components/Home.jsx'
 import Footer from './components/Footer.jsx'
 const App = () => {
-  const [category,setCategory]=useState('general');
+  const [category,setCategory]=useState('sports');
   return (
     <>
       <Navbar/>
