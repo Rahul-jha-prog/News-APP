@@ -1,6 +1,6 @@
 import React from 'react'
 //accepting props through object destructuring
-const layout = ({ title, description, imageUrl, newsUrl, author, date }) => {
+const Layout = ({ title, description, imageUrl, newsUrl, author, date }) => {
   return (
     <div className='bg-white p-3 rounded-lg shadow-md flex flex-col'>
       <img
@@ -18,4 +18,4 @@ const layout = ({ title, description, imageUrl, newsUrl, author, date }) => {
     </div>
   )
 }
-export default layout
+export default Layout

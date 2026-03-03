@@ -1,6 +1,6 @@
 import React from 'react'
 import { useEffect, useState } from 'react'
-import Layout from './layout.jsx'
+import Layout from "./Layout.jsx";
 const Home = ({ category }) => {
   const [Data, setData] = useState([]);
   useEffect(() => {
