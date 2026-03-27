@@ -5,11 +5,11 @@ import Layout from "./Layout.jsx";
 const Home = ({ category }) => {
   const [Data, setData] = useState([]);
 
-  useEffect(() => {
+  /*useEffect(() => {
     async function fetchData() {
       const apiKey = import.meta.env.VITE_NEWS_API_KEY;
       
-      const url = `https://gnews.io/api/v4/top-headlines?category=${category}&lang=en&max=6&apikey=${apiKey}`
+      //const url = `https://gnews.io/api/v4/top-headlines?category=${category}&lang=en&max=6&apikey=${apiKey}`
       
       try {
         const response = await fetch(url);
@@ -26,8 +26,7 @@ const Home = ({ category }) => {
       }
     }
     fetchData();
-  }, [category])
-
+  }, [category])*/
   return (
     <>
       <div className='w-full min-h-screen bg-gray-100 flex items-center justify-center p-8'>
